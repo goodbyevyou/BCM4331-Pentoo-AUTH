@@ -15,3 +15,11 @@ Configuración probada: htphy_5ghz=0, htphy_11n=1, htphy_txcal=1, htphy_rxcal=1.
 Resultado: status=0, asociación exitosa, RX 130 Mbps MCS15, TX 117 Mbps MCS14. No es una prueba de rendimiento de Internet. No se ha aislado la modificación causal ni validado estabilidad prolongada.
 
 Créditos: Linux b43 y https://github.com/Xerxes-2/b43-ht, revisión 1377b58. Los scripts reproducen el procedimiento de terminal; no son los binarios originales ni han sido probados independientemente.
+
+## Documentación de investigación
+
+- [Research history / Historial completo](docs/research-history.md)
+- [Kernel migration and recovery / Recuperación](docs/kernel-recovery.md)
+- [Experimental 7.x port / Port experimental](docs/kernel-7-experiment.md)
+
+La adaptación a 7.x es una propuesta todavía no validada.
