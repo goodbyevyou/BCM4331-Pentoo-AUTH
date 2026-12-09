@@ -25,3 +25,11 @@ One machine and one previously failing AP. The individual causal change is not i
 
 ## Credits
 Linux b43 contributors and Xerxes-2/b43-ht (GPL-2.0-only). This repository documents a separate Pentoo reproduction and adaptation, not authorship of upstream patches. See [Spanish guide](README.es.md), [results](results.md) and [upstream references](patches/README.md).
+
+## Research documentation
+
+- [Research history / Historial completo](docs/research-history.md)
+- [Kernel migration and recovery / Recuperación](docs/kernel-recovery.md)
+- [Experimental 7.x port / Port experimental](docs/kernel-7-experiment.md)
+
+The 7.x port is proposed, not validated.
