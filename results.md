@@ -10,11 +10,9 @@ Hardware: BCM4331 PCI 14e4:4331 rev 02, Apple subsystem 106b:00ef, core 29, HT P
 | V0.4A upstream patches 1–9 | 18 |
 | V0.4B upstream patches 1–10, HT enabled | 0 |
 
-Sanitized excerpts from user-provided terminal logs (addresses removed):
+Reconstructed failure summary (exact failure timestamps not verified), followed by sanitized successful log excerpts:
 ```
-[1172.245184] wlan0: authenticated
-[1172.246935] wlan0: RX AssocResp from [AP] (capab=0x1c11 status=18 aid=0)
-[1172.246942] wlan0: [AP] denied association (code=18)
+V0.4A: authentication followed by association rejection (status=18, aid=0), repeated through approximately t=1172 s.
 [1987.377903] wlan0: authenticated
 [1987.408152] wlan0: RX AssocResp from [AP] (capab=0x1c11 status=0 aid=4)
 [1987.408540] wlan0: associated
