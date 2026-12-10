@@ -1,0 +1,17 @@
+#!/sbin/openrc-run
+
+description="Broadcom BCM4331 Experimental V06"
+
+depend() {
+    need localmount
+    before NetworkManager
+}
+
+start() {
+    if [ "$(uname -r)" != "7.2.7-pentoo-bcm06" ]; then
+        return 0
+    fi
+    ebegin "Activando Broadcom BCM4331 V06"
+    modprobe b43 htphy_11n=1 htphy_5ghz=0 htphy_txcal=1 htphy_rxcal=1
+    eend $?
+}
