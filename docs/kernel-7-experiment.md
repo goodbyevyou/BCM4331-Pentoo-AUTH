@@ -1,11 +1,11 @@
 # Pentoo 7.x experimental port / Port experimental a Pentoo 7.x
 
-**Status: proposed, not tested on 7.x.** The validated association workaround is V0.4B on 6.18.53-pentoo, not on 7.2.3-pentoo. See [results](../results.md) and [kernel recovery](kernel-recovery.md).
+**Status: V0.6 succeeded in a short test on 7.2.7-pentoo-bcm06.** See [results](v06-results.md) and [actual reproduction](v06-reproduction.md). The original proposal below is retained as historical context. The validated association workaround is V0.4B on 6.18.53-pentoo, not on 7.2.3-pentoo. See [results](../results.md) and [kernel recovery](kernel-recovery.md).
 
 ## Baseline
 MacBookPro10,1, BCM4331 (14e4:4331), HT PHY rev 1, firmware 666.2. Stock b43 and patches 1–9 failed on the affected AP with association status 18; patches 1–10 with HT enabled succeeded on 6.18.53-pentoo (status 0, NetworkManager activation, RX/TX PHY rates 130/117 Mbps). The original 7.2.3-pentoo had reported Wi-Fi-related panics, without a captured original stack trace. Neither a universal fix nor panic-free operation has been established.
 
-## Proposed experiment
+## Original proposed experiment (historical)
 1. Preserve a bootable 6.18.53-pentoo entry, recovery media and backups. Save work and arrange alternative network access. Do not replace installed modules.
 2. Boot the target 7.x kernel separately. Record uname -r, lspci -nnk, modinfo b43, lsmod, iw dev, iw list, and relevant dmesg. Preserve pstore crash evidence if available. Establish a stock-driver baseline.
 3. Obtain the exact target kernel source, configuration, compiler, Module.symvers and RANDSTRUCT seed. A newly prepared tree alone may not match a distribution binary. Verify CONFIG_B43=m and CONFIG_B43_PHY_HT=y. Never force-load a mismatched module.
