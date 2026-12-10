@@ -1,4 +1,4 @@
-# Solución experimental BCM4331 — V0.6 / V0.4B
+# Solución experimental BCM4331 — V0.6G / V0.4B
 
 En una MacBook Pro Retina 15 Mid 2012 A1398 con Pentoo y kernel 6.18.53-pentoo, el adaptador interno BCM4331 autenticaba pero el router rechazaba la asociación con código 18. No era un fallo demostrado de contraseña: el rechazo precedía la negociación WPA2.
 
@@ -25,3 +25,7 @@ Créditos: Linux b43 y https://github.com/Xerxes-2/b43-ht, revisión 1377b58. Lo
 ## V0.6 — éxito experimental en Linux 7
 
 El 10 de diciembre de 2026 se consiguió asociación con el punto de acceso anteriormente rechazado y 5/5 respuestas ICMP en 7.2.7-pentoo-bcm06. Véanse [resultados](docs/v06-results.md) y [reproducción](docs/v06-reproduction.md). El procedimiento anterior corresponde a V0.4B. Estabilidad prolongada pendiente.
+
+## V0.6G — Activación persistente validada
+
+Tras reiniciar, OpenRC inició el servicio automáticamente, wlan0 quedó conectado y el kernel experimental activo. El usuario confirma menú GRUB oculto y logo correcto. Véase [guía de arranque persistente](docs/v06g-persistent-boot.md).
