@@ -8,6 +8,8 @@ The experimental GRUB entry initially blacklisted b43 to permit controlled activ
 
 Firmware files: b43/ucode29_mimo.fw, b43/ht0initvals29.fw, b43/ht0bsinitvals29.fw. No proprietary firmware included. SSID, MAC addresses and local UUIDs omitted.
 
-Limits: one machine/AP, short test; 5 GHz disabled, long-term stability, suspend/resume, automatic loading and throughput not yet validated. Individual causal patch not isolated. This is not a universal fix.
+Limits: one machine/AP, short test; 5 GHz disabled, long-term stability, suspend/resume, throughput not yet validated. Individual causal patch not isolated. This is not a universal fix.
 
 See [reproduction](v06-reproduction.md). Credits: Linux/Pentoo and upstream Xerxes-2/b43-ht contributors.
+
+Follow-up V0.6G: automatic loading and association after reboot validated; see [persistent boot](v06g-persistent-boot.md).
