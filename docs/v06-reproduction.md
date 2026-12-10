@@ -8,6 +8,6 @@ Reconstructed procedure, not independently executed as a standalone script. Keep
 4. Generate a host-only dracut initramfs for 7.2.7-pentoo-bcm06, including b43 bcma ssb i915 and omitting wl. Inspect contents and root filesystem support. The tested initramfs was 140 MiB. Do not overwrite a working initramfs.
 5. On the tested system the EFI partition was too small. Kernel and initramfs were placed in /boot-kernels/7.2.7-pentoo-bcm06 on the Btrfs root; GRUB btrfs support and file hashes were verified using grub-fstest. Use your own root UUID, filesystem and GRUB configuration; retain the working default. Start with rd.driver.blacklist=b43 modprobe.blacklist=b43 and the four HT parameters. Validate GRUB syntax before installing its configuration.
 6. Boot the experimental entry, verify uname -r, save work, run scripts/activate-v06.sh. Connect using nmtui. Record iw link, nmcli, dmesg and ping. If a crash occurs boot the original kernel.
-7. Automatic activation and Plymouth integration remain separate follow-up tests.
+7. Automatic activation was subsequently validated using OpenRC in V0.6G; see [persistent boot](v06g-persistent-boot.md). The existing boot logo was reported satisfactory; no separate Plymouth modification was required or validated.
 
 The exact original compiled module, source tree and configuration have not yet been uploaded from the test machine. The scripts reconstruct the observed procedure, not a binary release.
