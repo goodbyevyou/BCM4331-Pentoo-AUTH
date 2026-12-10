@@ -1,4 +1,4 @@
-# BCM4331-Pentoo-AUTH — V0.6 / V0.4B
+# BCM4331-Pentoo-AUTH — V0.6G / V0.4B
 
 Experimental reproduction of a successful association-error-18 workaround on a MacBook Pro Retina 15-inch Mid 2012 (A1398, MacBookPro10,1), Pentoo Linux, kernel 6.18.53-pentoo.
 
@@ -35,3 +35,7 @@ Linux b43 contributors and Xerxes-2/b43-ht (GPL-2.0-only). This repository docum
 ## V0.6 — Linux 7.x successful short test
 
 On 2026-12-10, 7.2.7-pentoo-bcm06 successfully associated with the previously failing AP and returned 5/5 ICMP replies. See [results](docs/v06-results.md) and [reproduction](docs/v06-reproduction.md). The instructions above are for V0.4B only. Long-term stability remains unverified.
+
+## V0.6G — Persistent activation validated
+
+OpenRC service started automatically after reboot, wlan0 connected, experimental kernel active. Operator confirms hidden GRUB and satisfactory boot logo. See [persistent boot guide](docs/v06g-persistent-boot.md).
