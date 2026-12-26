@@ -39,3 +39,7 @@ On 2026-12-10, 7.2.7-pentoo-bcm06 successfully associated with the previously fa
 ## V0.6G — Persistent activation validated
 
 OpenRC service started automatically after reboot, wlan0 connected, experimental kernel active. Operator confirms hidden GRUB and satisfactory boot logo. See [persistent boot guide](docs/v06g-persistent-boot.md).
+
+## AI-use notice / Aviso de uso por IA
+
+[AI-use policy / Política de uso por IA](AI-USE-POLICY.md). No change to existing GPL or third-party license terms.
